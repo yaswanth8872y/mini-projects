@@ -349,5 +349,6 @@ int main()
 	cGameManager c;
 	c.Game();
 	//INSERT
+	//new
 	return 0;
 }
